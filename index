@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BerzerkRepair | Reparación de Celulares y Computadoras</title>
+
+  <!-- SEO Básico -->
+  <meta name="description" content="BerzerkRepair – Taller técnico especializado en reparación de celulares, tablets y computadoras. Diagnóstico profesional, servicio rápido y atención por WhatsApp.">
+  <meta name="keywords" content="reparación de celulares, reparación de computadoras, técnico celular, cambio de pantalla, formateo PC, BerzerkRepair">
+  <meta name="author" content="BerzerkRepair">
+
+  <!-- Open Graph (Facebook & WhatsApp) -->
+  <meta property="og:title" content="BerzerkRepair | Taller Técnico Especializado">
+  <meta property="og:description" content="Servicio técnico profesional en celulares, tablets y PC. Diagnóstico real y atención directa por WhatsApp.">
+  <meta property="og:image" content="logo.png">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600&family=Rajdhani:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --red:#b11217;
+      --dark:#070707;
+      --gray:#141414;
+      --text:#e5e5e5;
+      --accent:#8b0000;
+    }
+
+    *{box-sizing:border-box; margin:0; padding:0}
+
+    body{
+      font-family:'Rajdhani', sans-serif;
+      background: radial-gradient(circle at top, #1b1b1b, #000);
+      color:var(--text);
+    }
+
+    header{
+      background:linear-gradient(to bottom,#000,#0d0d0d);
+      padding:50px 20px;
+      text-align:center;
+      border-bottom:4px solid var(--red);
+    }
+
+    header img{
+      max-width:260px;
+      margin-bottom:20px;
+      filter:drop-shadow(0 0 20px rgba(177,18,23,.6));
+    }
+
+    header h1{
+      font-family:'Oswald',sans-serif;
+      font-size:3.2rem;
+      color:var(--red);
+      letter-spacing:3px;
+    }
+
+    header p{color:#bbb; font-size:1.1rem}
+
+    nav{
+      background:#000;
+      display:flex;
+      justify-content:center;
+      gap:30px;
+      padding:15px;
+      border-bottom:1px solid #222;
+    }
+
+    nav a{color:#ddd;text-decoration:none;font-weight:600}
+    nav a:hover{color:var(--red)}
+
+    section{padding:70px 20px;max-width:1200px;margin:auto}
+
+    h2{color:var(--red);margin-bottom:30px;font-family:'Oswald',sans-serif}
+
+    .services{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:25px}
+
+    .card{
+      background:linear-gradient(160deg,#0f0f0f,#1c1c1c);
+      border:1px solid #2a2a2a;
+      border-left:5px solid var(--red);
+      padding:25px;
+      border-radius:10px;
+      box-shadow:0 15px 35px rgba(0,0,0,.8);
+    }
+
+    .card h3{color:#ff3b3b;margin-bottom:10px}
+    .card p{color:#ccc}
+
+    .cta{
+      background:#000;
+      border:2px solid var(--red);
+      padding:40px;
+      border-radius:12px;
+      text-align:center;
+      box-shadow:0 0 25px rgba(177,18,23,.4);
+    }
+
+    .cta button{
+      background:var(--red);
+      color:#fff;
+      border:none;
+      padding:16px 34px;
+      margin:12px;
+      font-size:1rem;
+      border-radius:8px;
+      cursor:pointer;
+      font-weight:600;
+    }
+
+    .cta button:hover{background:#e11c24}
+
+    form{
+      display:grid;
+      gap:15px;
+      max-width:500px;
+      margin:30px auto 0;
+    }
+
+    input, textarea{
+      background:#111;
+      border:1px solid #333;
+      padding:12px;
+      color:#fff;
+      border-radius:6px;
+    }
+
+    input:focus, textarea:focus{outline:none;border-color:var(--red)}
+
+    footer{
+      background:#000;
+      padding:30px;
+      text-align:center;
+      color:#777;
+      border-top:3px solid var(--red);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="logo.png" alt="BerzerkRepair Logo">
+  <h1>BerzerkRepair</h1>
+  <p>Taller técnico brutalmente eficiente | Celulares • Tablets • PC</p>
+</header>
+
+<nav>
+  <a href="#servicios">Servicios</a>
+  <a href="#diagnostico">Diagnóstico</a>
+  <a href="#contacto">Contacto</a>
+</nav>
+
+<section id="servicios">
+  <h2>🔧 Servicios Técnicos</h2>
+  <div class="services">
+    <div class="card"><h3>📱 Celulares & Tablets</h3><p>Pantallas, baterías, centros de carga, software y liberaciones.</p></div>
+    <div class="card"><h3>💻 Computadoras</h3><p>Mantenimiento, formateo, upgrades, limpieza profunda y reparación.</p></div>
+    <div class="card"><h3>🖥️ Armado de PC</h3><p>PC gamer, oficina o workstation optimizada.</p></div>
+    <div class="card"><h3>🔓 FRP Google</h3><p>Eliminación de cuentas Google en modelos compatibles.</p></div>
+  </div>
+</section>
+
+<section id="diagnostico">
+  <div class="cta">
+    <h2>🔍 Solicita Diagnóstico</h2>
+    <p>Atención real, honesta y profesional.</p>
+    <a href="https://wa.me/5216311910770" target="_blank"><button>WhatsApp Directo</button></a>
+
+    <form action="https://formsubmit.co/tucorreo@email.com" method="POST">
+      <input type="text" name="nombre" placeholder="Nombre" required>
+      <input type="tel" name="telefono" placeholder="Teléfono" required>
+      <textarea name="problema" rows="4" placeholder="Describe el problema" required></textarea>
+      <button type="submit">Enviar Diagnóstico</button>
+    </form>
+  </div>
+</section>
+
+<section id="contacto">
+  <div class="cta">
+    <h2>⚡ Servicio rápido y confiable</h2>
+    <p>Agenda hoy mismo tu reparación</p>
+    <a href="https://wa.me/5216311910770" target="_blank"><button>WhatsApp</button></a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 BerzerkRepair | Taller técnico especializado</p>
+</footer>
+
+<!-- Botón flotante WhatsApp -->
+<a href="https://wa.me/521XXXXXXXXXX" target="_blank" style="position:fixed;bottom:20px;right:20px;background:#25d366;color:#fff;padding:15px 20px;border-radius:50px;font-weight:600;text-decoration:none;box-shadow:0 0 20px rgba(37,211,102,.6);z-index:999;">💬 WhatsApp</a>
+
+<!-- Facebook Pixel (reemplaza PIXEL_ID) -->
+<script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', 'PIXEL_ID');
+  fbq('track', 'PageView');
+</script>
+
+<!-- Google Analytics 4 (reemplaza G-XXXXXXX) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XXXXXXX');
+</script>
+
+</body>
+</html>
